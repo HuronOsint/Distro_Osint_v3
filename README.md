@@ -12,7 +12,7 @@
 * **Centro de Mando y Asistencia:** Dashboard interactivo de bienvenida y **Agente de IA OSINT** integrado para la gestión de casos y registro de bitácoras de investigación.
 ---
 Solo nos resta animarte a que descargues nuestra nueva OVA, y disfrutes usándola tanto como nosotros hemos disfrutado creándola.
-* MEGA: https://mega.nz/file/faQQWDCJ#61FdCh6AY9dIL0U6izXibgNwEfc7Q5BXvRqKU6cEaCc
+* MEGA: https://mega.nz/file/jLpDBIJY#PlJWMq50TlCWQn0hDsRgvsUGK1LlqQB2e6dNFfm3Ra8
 ---
 
 🔑 **Credenciales de Acceso:**
