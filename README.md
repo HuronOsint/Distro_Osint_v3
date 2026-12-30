@@ -18,4 +18,4 @@ Solo nos resta animarte a que descargues nuestra nueva OVA, y disfrutes usándol
 🔑 **Credenciales de Acceso:**
 
 * **Usuario:** `huron`
-* **Contraseña:** `osint`
+* **Pass:** `osint`
